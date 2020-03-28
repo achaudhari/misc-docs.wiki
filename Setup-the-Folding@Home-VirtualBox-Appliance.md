@@ -54,8 +54,10 @@ You can install VirtualBox using the package manager on your distro or use the i
 
 - Find "Oracle VM VirtualBox" in the Programs/Application list in the operating system you are running and start it
 - Go to File -> Import Appliance...
-- In first screen of "Import Virtual Appliance", select the location where `Folding_At_Home_Client.ova` was downloaded (most likely in your Downloads directory) in the previous step then hit "Next"/"Continue" at the bottom
-- You should now see a screen like the following. You can choose to use all the default options or increase the number of CPUs or the amount of RAM you want to allocate for the Folding@Home client. If you aren't sure, left the values as defaults. Hit "Import" after you are done.
+- In first screen of "Import Virtual Appliance", select the `Folding_At_Home_Client.ova` that you just downloaded (most likely in your Downloads directory), then hit "Next"/"Continue" at the bottom
+- You should now see a screen like the following. Hit "Import" after you are done.
+  - You can choose to use all the default options or increase the number of CPUs or the amount of RAM you want to allocate for the Folding@Home client. If you aren't sure, leave the values as they are.
+  - Note that the "Base Folder" in your case might be different that what's in the screenshot 
 
 [[https://github.com/achaudhari/misc-docs/blob/master/res/setup_fah_vbox_appliance/vbox_import.png|width=500px]]
 
