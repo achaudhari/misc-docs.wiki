@@ -62,10 +62,10 @@ You can install VirtualBox using the package manager on your distro or use the i
 [[https://github.com/achaudhari/misc-docs/blob/master/res/setup_fah_vbox_appliance/vbox_import.png|width=500px]]
 
 - VirtualBox will take a minute or so to import the appliance then open the main view that looks like the following. Click on "Start" to start the virtual machine
+  - Note that on MacOS you will have to give VirtualBox access to your keystrokes through "Security & Privacy" where you must check "VirtualBox.app" in the Privacy tab
 
 [[https://github.com/achaudhari/misc-docs/blob/master/res/setup_fah_vbox_appliance/vbox_main.png|width=500px]]
 
-- Note that on MacOS you will have to give VirtualBox access to your keystrokes through "Security & Privacy" where you check "VirtualBox.app" in the Privacy tab
 
 - If you see any notifications in the screen you can get rid of them using the button below
 
