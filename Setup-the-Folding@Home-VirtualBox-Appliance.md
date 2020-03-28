@@ -79,7 +79,7 @@ The client has four main screens:
 - The "Status and Control" section at the top which has buttons for starting and pausing folding and a slider to control how much CPU power needs to go to the folding operation
 - A "Folding Slots" screen that show the current status how you CPU is being used. The default state is "Paused" so nothing will happen until you hit the "Fold" button above
 - A "Work Queue" screen that shows what's currently happening
-- A "Selected Work Unit" screen that will display details about the actual folding job that is running including progress, estimated time and the project code. You can look up the project code on the Folding@Home website to see which disease that drug is meant for. You can check the status of each item in the work queue
+- A "Selected Work Unit" screen that will display details about the actual folding job that is running including progress, estimated time and the project code. You can look up the project code at https://apps.foldingathome.org/psummary to see which disease that drug is meant for. You can check the status of each item in the work queue
 
 #### Main Buttons
 
@@ -122,3 +122,4 @@ This application is basically leasing your CPU to perform a task that someone in
 * [Folding@Home Wiki](https://en.wikipedia.org/wiki/Folding@home)
 * [Folding@Home Github](https://github.com/FoldingAtHome)
 * [Folding@Home and Coronavirus](https://foldingathome.org/2020/03/15/coronavirus-what-were-doing-and-how-you-can-help-in-simple-terms/)
+* [Folding@Home Projects](https://apps.foldingathome.org/psummary)
