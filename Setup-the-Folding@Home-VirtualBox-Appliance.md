@@ -113,7 +113,7 @@ https://foldingathome.org/faqs/rules-policies/safe-run-foldinghome/
 
 https://foldingathome.org/faqs/miscellaneous/what-about-security-issues/
 
-This application is basically leasing your CPU to perform a task that someone in a research lab thinks is working towards a good cause. While it's hard to predict if your CPU is actually helping contribute to the good cause or not, the packaged virtual machine at least makes sure that the program is isolated and sandboxed. It does not have access to any of your personal files and by shutting down the virtual machine you are stopping all activities carried out by the all applications in the foreground and the background.
+This application is basically leasing your CPU to perform a task that someone in a research lab thinks is working towards a good cause. While it's hard to predict if your CPU is actually helping contribute to the good cause or not, the packaged virtual machine at least makes sure that the program is isolated and sandboxed. It does not have access to any of your personal files and by shutting down the virtual machine you are stopping all activities carried out by all applications in the foreground and the background.
 
 ### Reference
 
