@@ -110,6 +110,7 @@ Here are the various states that the application can be in:
 ### Security and Privacy
 
 https://foldingathome.org/faqs/rules-policies/safe-run-foldinghome/
+
 https://foldingathome.org/faqs/miscellaneous/what-about-security-issues/
 
 This application is basically leasing you CPU to perform a task that someone in a research lab thinks is important to and working towards a noble cause. While it's hard to predict if your CPU is actually helping contribute to the noble cause or not, the packaged virtual machine at least makes sure that the program is isolated and sandboxed. It does not have access to any of your personal file and by shutting down the virtual machine you are stopping all activities carried out by the application in the foreground and the background.
