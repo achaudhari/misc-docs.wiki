@@ -91,7 +91,7 @@ The client has four main screens:
 
 #### What happens when I hit "Fold"
 
-When you start folding, you are telling the servers in Stanford that you are ready to accept tasks to work on. At that point you have to wait for the server to assign you some work which may take anywhere between minutes to hours. The idea is that you just leave the application in "Fold" mode and go about your business. The appliance will take at most 2 CPUs in the background which should give most modern computers enough processing power to do other things, so you can continue using your computer.
+When you start folding, you are telling the Folding@Home servers that you are ready to accept tasks to work on. At that point you have to wait for the server to assign you some work which may take anywhere between minutes to hours. The idea is that you just leave the application in "Fold" mode and go about your business. The appliance will take at most 2 CPUs in the background which should give most modern computers enough processing power to do other things, so you can continue using your computer.
 
 Here are the various states that the application can be in:
 
